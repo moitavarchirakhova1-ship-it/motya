@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>კითხვის თავგადასავალი</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ზედა მენიუ -->
+    <header class="header">
+        <a href="#home" class="logo">
+            📚 კითხვის თავგადასავალი
+        </a>
+
+        <nav>
+            <a href="#home">მთავარი</a>
+            <a href="#books">ჩემი წიგნები</a>
+            <a href="#dictionary">ლექსიკონი</a>
+            <a href="#profile">ჩემი გმირი</a>
+        </nav>
+    </header>
+
+
+    <!-- მთავარი მისასალმებელი სივრცე -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-text">
+
+                <span class="welcome">🌈 კეთილი იყოს შენი მობრძანება!</span>
+
+                <h1>
+                    შენი შემდეგი თავგადასავალი
+                    <span>აქ იწყება!</span>
+                </h1>
+
+                <p>
+                    წაიკითხე საინტერესო ისტორიები,
+                    აღმოაჩინე ახალი სიტყვები და
+                    გახდი შენი საკუთარი ისტორიის გმირი!
+                </p>
+
+                <a href="#books" class="main-button">
+                    დავიწყოთ კითხვა 🚀
+                </a>
+
+            </div>
+
+            <div class="hero-character">
+                <div class="character-circle">
+                    🧙🏻‍♂️
+                </div>
+                <p>გამარჯობა! მე შენი მეგზური ვარ!</p>
+            </div>
+
+        </section>
+
+
+        <!-- წიგნების განყოფილება -->
+        <section class="books-section" id="books">
+
+            <div class="section-heading">
+                <h2>აირჩიე შენი ისტორია 📖</h2>
+                <p>რომელ თავგადასავალში გინდა მოგზაურობა?</p>
+            </div>
+
+            <div class="book-container">
+
+                <article class="book-card castle">
+                    <div class="book-picture">🏰</div>
+                    <h3>იდუმალი ციხესიმაგრე</h3>
+                    <p>საიდუმლოებით სავსე თავგადასავალი.</p>
+                    <button onclick="openBook('castle')">
+                        წაკითხვა
+                    </button>
+                </article>
+
+                <article class="book-card forest">
+                    <div class="book-picture">🌳</div>
+                    <h3>ტყის საიდუმლო</h3>
+                    <p>აღმოაჩინე ჯადოსნური ტყე.</p>
+                    <button onclick="openBook('forest')">
+                        წაკითხვა
+                    </button>
+                </article>
+
+                <article class="book-card dragon">
+                    <div class="book-picture">🐉</div>
+                    <h3>დრაკონის მეგობარი</h3>
+                    <p>ისტორია მეგობრობისა და სიკეთის შესახებ.</p>
+                    <button onclick="openBook('dragon')">
+                        წაკითხვა
+                    </button>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- მოსწავლის პერსონაჟი -->
+        <section class="profile-section" id="profile">
+
+            <h2>ჩემი პატარა გმირი 🧙</h2>
+
+            <div class="profile-card">
+
+                <div class="avatar">🧑🏻‍🚀</div>
+
+                <h3>მომავალი მკითხველი</h3>
+
+                <p>შენი მიღწევები:</p>
+
+                <div class="statistics">
+                    <div>
+                        <strong id="points">0</strong>
+                        <span>⭐ ქულა</span>
+                    </div>
+
+                    <div>
+                        <strong id="stories">0</strong>
+                        <span>📚 ისტორია</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ლექსიკონის განყოფილება -->
+        <section class="dictionary-section" id="dictionary">
+
+            <h2>ახალი სიტყვების სამყარო 💡</h2>
+
+            <p>
+                ყოველი ახალი სიტყვა ახალი აღმოჩენაა!
+            </p>
+
+            <div class="dictionary-example">
+                <span>📖</span>
+                <div>
+                    <h3>იდუმალი</h3>
+                    <p>რაღაც ისეთი, რაც უცნობია და საიდუმლოს შეიცავს.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>🌈 კითხვის თავგადასავალი</p>
+        <p>იკითხე, აღმოაჩინე და გაიზარდე ცოდნით!</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
